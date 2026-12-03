@@ -146,13 +146,13 @@ If you'd like to support my work, you can also buy me a coffee via my **[GitHub 
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Odoo Payroll](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+- **[Odoo Payroll](https://github.com/odoo/odoo)** [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   Open-source ERP (LGPL-3.0) with "salary adjustments" that include an **Assignment of Salary** type explicitly described as for "legally enforceable orders requiring part of an employee's wages to be paid to another party"—the closest built-in concept to garnishment. Supports total amount tracking with automatic closure when paid in full, but **does not enforce jurisdiction-specific withholding limits or priority rules**; compliance logic must be configured manually.
 
-- **[ERPNext / Frappe HR](https://github.com/frappe/hrms)** [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
+- **[ERPNext / Frappe HR](https://github.com/frappe/hrms)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
   Open-source HRMS (GPL-3.0) with salary structures that can include garnishment deductions as salary components; third-party guides note that garnishments can be represented but "garnishment calculations should follow applicable legal requirements" and the system does not automatically calculate or enforce CCPA limits. No dedicated garnishment workflow, agency correspondence, or priority engine.
 
-- **[Coati Payroll](https://github.com/bmosoluciones/coati-payroll)** [![GitHub stars](https://img.shields.io/github/stars/bmosoluciones/coati-payroll?style=social&color=white)](https://github.com/bmosoluciones/coati-payroll/stargazers)  
+- **[Coati Payroll](https://github.com/bmosoluciones/coati-payroll)** [![GitHub_Stars](https://img.shields.io/github/stars/bmosoluciones/coati-payroll?style=social&color=white)](https://github.com/bmosoluciones/coati-payroll/stargazers)  
   Open-source, jurisdiction-agnostic payroll calculation engine where all earnings, deductions, priority-based deductions, loans, and benefits are defined via configuration rather than hardcoded legal rules. Supports custom deduction schemas adaptable for court-ordered wage garnishments and priority-ordered withholdings.
 
 - **[Erpclaw People](https://cn.clawhub-mirror.com/mailnike/erpclaw-people)**  
@@ -228,3 +228,12 @@ If you'd like to support my work, you can also buy me a coffee via my **[GitHub 
 **Made for payroll compliance officers, HR operations leaders, and finance teams evaluating garnishment processing options.**  
 
 Let's be honest about the limits of open-source in regulated, high-liability payroll functions.
+
+## Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Wage-Garnishment-Compliance&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Wage-Garnishment-Compliance_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Wage-Garnishment-Compliance_growth.svg">
+  </picture>
+</a>
